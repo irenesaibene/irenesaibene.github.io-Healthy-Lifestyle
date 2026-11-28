@@ -1,2 +1,2 @@
-# my-repo
+# MY REPOSITORY
 Repo for my exam project
