@@ -1,0 +1,36 @@
+
+---
+title: "Web Communication Project"
+subtitle: "Presentazione del sito web"
+format: revealjs
+---
+
+## Introduzione
+
+Il mio progetto consiste nella realizzazione
+di un sito web.
+
+---
+
+## Tecnologie utilizzate
+
+- HTML
+- CSS
+- GitHub
+
+---
+
+## Struttura del sito
+
+Il sito è composto da:
+
+- index.html
+- mystyle.css
+- cartella imgs
+
+---
+
+## Conclusioni
+
+In questa sezione spiegherò
+cosa ho imparato durante il progetto.
