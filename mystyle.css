@@ -51,7 +51,7 @@ nav a:hover{
     width: 70%;
     margin-left: auto;
     margin-right: auto;
-    padding-top: 220px;
+    padding-top: 250px;
     color: #4a5d42;
     text-align: center;
 }
@@ -59,6 +59,7 @@ nav a:hover{
 .hero-text h2{
     font-size: 50px;
     margin-bottom: 20px;
+    font-weight: 600;
 }
 
 .section-divider {
@@ -221,6 +222,28 @@ nav a:hover{
     font-size: 40px;
     font-weight: bold;
     color: #354C3A;
+}
+
+.videos {
+    background-color: #F5F2E9;
+    color: #354C3A;
+    text-align: center;
+    padding: 40px 30px 60px 30px;
+}
+
+.video-columns {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.video-item {
+    width: 45%;
+}
+
+.video-item iframe{
+    border-radius: 15px;
 }
 
 
