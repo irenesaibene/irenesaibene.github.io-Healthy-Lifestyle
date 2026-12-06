@@ -20,11 +20,11 @@
         <hr class="line-nav">
 
         <nav>
-            <a href="#home">HOME</a>
-            <a href="#nutrition">NUTRITION</a>
-            <a href="#lifestyle">LIFESTYLE</a>
-            <a href="#recipes">RECIPES</a>
-            <a href="#videos">VIDEOS</a>
+            <a href="#" onclick="showSection('home')">HOME</a>
+            <a href="#" onclick="showSection('page-nutrition')">NUTRITION</a>
+            <a href="#" onclick="showSection('page-lifestyle')">LIFESTYLE</a>
+            <a href="#" onclick="showSection('page-recipes')">RECIPES</a>
+            <a href="#" onclick="showSection('page-videos')">VIDEOS</a>
         </nav>
     </header>
 
@@ -35,169 +35,224 @@
         </div>
     </section>
 
-    <div class="section-divider" id="nutrition">
-        <p>01 - NUTRITION</p>
-    </div>
+    <div id="page-nutrition" style="display: none;">
 
-    <section class="pyramid">
-        <h3 class="section-title"> The Food Pyramid </h3>
-        <p class="section-subtitle">Discover the foundations of a balanced and varied diet</p>
-
-        <img src="imgs/food pyramid.jpg" alt="Mediterranean food pyramid">
-
-        <p class="section-description">The food pyramid is a visual guide to understanding food groups and healthy eating habits.</p>
-    </section>
-
-    <div class="section-divider" id="lifestyle">
-        <p>02-LIFESTYLE</p>
-    </div>
-
-    <section class="lifestyle">
-        <h3 class="section-title"> Small habits, big changes</h3>
-        <p class="section-subtitle">Discover simple ways to feel better every day </p>
-
-        <div class="lifestyle-columns">
-            <div class="lifestyle-items">
-                <img src="imgs/walk.jpg" alt="Walking">
-                <h4 class="image-title">MOVE DAILY</h4>
-                <p class="section-description">Stay active and enjoy movement every day.</p>
-            </div>
-
-            <div class="lifestyle-items">
-                <img src="imgs/drink.jpg" alt="Drinking">
-                <h4 class="image-title">STAY HYDRATED</h4>
-                <p class="section-description">Drink water regularly to support your well-being.</p>
-            </div>
-
-            <div class="lifestyle-items">
-                <img src="imgs/sleep.jpg" alt="Sleeping">
-                <h4 class="image-title">REST WELL</h4>
-                <p class="section-description">Make time for quality sleep and relex.</p>
-            </div>
+        <div class="section-divider" id="nutrition">
+            <p>01 - NUTRITION</p>
         </div>
-    </section>
 
-    <div class="section-divider" id="recipes">
-        <p>03-RECIPES</p>
+        <section class="pyramid">
+            <h3 class="section-title"> The Food Pyramid </h3>
+            <p class="section-subtitle">Discover the foundations of a balanced and varied diet</p>
+
+            <img src="imgs/food pyramid.jpg" alt="Mediterranean food pyramid">
+
+            <p class="section-description">The food pyramid is a visual guide to understanding food groups and healthy eating habits.</p>
+        </section>
     </div>
 
-    <section class="recipes">
-        <h3 class="section-title">Healthy eating made simple.</h3>
-        <p class="section-subtitle">Explore easy and nutritious recipes for everydaylife.</p>
+    <div id="page-lifestyle" style="display: none;">
 
-        <div id="recipesCarousel" class="carousel slide">
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img src="imgs/bowl yogurt.jpg" class="d-block w-100" alt="">
-                    <h4 class="image-title">YOGURT BOWL </h4>
-                    <p class="section-description">A colorful combination of greek yogurt, honey, berries, and granola.</p>
+        <div class="section-divider" id="lifestyle">
+            <p>02-LIFESTYLE</p>
+        </div>
 
-                    <h5> Ingredients:</h5>
-                    <ul class="recipe-ingredients">
-                        <li>Greek yogurt</li>
-                        <li>Honey</li>
-                        <li>Blueberries, Raspberries, Blackberries</li>
-                        <li>Granola</li>
-                    </ul>
+        <section class="lifestyle">
+            <h3 class="section-title"> Small habits, big changes</h3>
+            <p class="section-subtitle">Discover simple ways to feel better every day </p>
 
-                    <a class="recipe-link" href="https://www.buttalapasta.it/articolo/bowl-yogurt-greco-miele-frutti-bosco-granola/248555/" target="_blank">View Full Recipe</a>
+            <div class="lifestyle-columns">
+                <div class="lifestyle-items">
+                    <img src="imgs/walk.jpg" alt="Walking">
+                    <h4 class="image-title">MOVE DAILY</h4>
+                    <p class="section-description">Stay active and enjoy movement every day.</p>
                 </div>
 
-                <div class="carousel-item">
-                    <img src="imgs/avocado toast.jpg" class="d-block w-100" alt="">
-                    <h4 class="image-title">AVOCADO TOAST</h4>
-                    <p class="section-description">A simple and delicious snack</p>
-                
-                    <h5> Ingredients:</h5>
-                    <ul class="recipe-ingredients">
-                        <li>Avocado</li>
-                        <li>Eggs </li>
-                        <li>Grain breads</li>
-                        <li>Salt</li>
-                        <li>Black pepper</li>
-                        <li>Lemon juice</li>
-                    </ul>
-
-                    <a class="recipe-link" href="https://www.k-recipes.com/avocado-egg-toast/" target="_blank">View Full Recipe</a>
+                <div class="lifestyle-items">
+                    <img src="imgs/drink.jpg" alt="Drinking">
+                    <h4 class="image-title">STAY HYDRATED</h4>
+                    <p class="section-description">Drink water regularly to support your well-being.</p>
                 </div>
 
-                <div class="carousel-item">
-                    <img src="imgs/cheackpea farinata.jpg" class="d-block w-100" alt="">
-                    <h4 class="image-title">CHEAKPEA FARINATA</h4>
-                    <p class="section-description">A crispy and delicious Mediterranean dish.</p>
-                
-                    <h5> Ingredients:</h5>
-                    <ul class="recipe-ingredients">
-                        <li>Chickpea flour</li>
-                        <li>Water</li>
-                        <li>Zucchini</li>
-                        <li>Olive oil</li>
-                        <li>Salt</li>
-                        <li>Pepper</li>
-                    </ul>
-
-                    <a class="recipe-link" href="https://www.nostrofiglio.it/famiglia/ricette/farinata-di-ceci-e-zucchine-il-segreto-per-far-mangiare-i-legumi-ai-bambini" target="_blank">View Full Recipe</a>
-                </div>
-
-                <div class="carousel-item">
-                    <img src="imgs/grilled salmon.jpg" class="d-block w-100" alt="">
-                    <h4 class="image-title">GRILLED SALMON</h4>
-                    <p class="section-description">A healthy and flavorful protein-rich meal.</p>
-                
-                    <h5> Ingredients:</h5>
-                    <ul class="recipe-ingredients">
-                        <li>Salmon fillets</li>
-                        <li>Mixed vegetables</li>
-                        <li>Lemon</li>
-                        <li>Olive oil</li>
-                        <li>Seasonings</li>
-                        <li>Fresh herbs</li>
-                    </ul>
-
-                    <a class="recipe-link" href="https://www.greenspringsbistro.com/grilled-salmon-with-veggies-recipe/#google_vignette" target="_blank">View Full Recipe</a>
+                <div class="lifestyle-items">
+                    <img src="imgs/sleep.jpg" alt="Sleeping">
+                    <h4 class="image-title">REST WELL</h4>
+                    <p class="section-description">Make time for quality sleep and relex.</p>
                 </div>
             </div>
+        </section>
+    </div>
 
-            <button class="carousel-control-prev" type="button" data-bs-target="#recipesCarousel" data-bs-slide="prev">
-                <span class="arrow-symbol">&#10094;</span>
-                <span class="visually-hidden">Previous</span>
-            </button>
+    <div id="page-recipes" style="display: none;">
 
-            <button class="carousel-control-next" type="button" data-bs-target="#recipesCarousel" data-bs-slide="next">
-                <span class="arrow-symbol">&#10095;</span>
-                <span class="visually-hidden">Next </span>
-            </button>
+        <div class="section-divider" id="recipes">
+            <p>03-RECIPES</p>
+        </div>
+
+        <section class="recipes">
+            <h3 class="section-title">Healthy eating made simple.</h3>
+            <p class="section-subtitle">Explore easy and nutritious recipes for everydaylife.</p>
+
+            <div id="recipesCarousel" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="imgs/bowl yogurt.jpg" class="d-block w-100" alt="">
+                        <h4 class="image-title">YOGURT BOWL </h4>
+                        <p class="section-description">A colorful combination of greek yogurt, honey, berries, and granola.</p>
+
+                        <h5> Ingredients:</h5>
+                        <ul class="recipe-ingredients">
+                            <li>Greek yogurt</li>
+                            <li>Honey</li>
+                            <li>Blueberries, Raspberries, Blackberries</li>
+                            <li>Granola</li>
+                        </ul>
+
+                        <a class="recipe-link" href="https://www.buttalapasta.it/articolo/bowl-yogurt-greco-miele-frutti-bosco-granola/248555/" target="_blank">View Full Recipe</a>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imgs/avocado toast.jpg" class="d-block w-100" alt="">
+                        <h4 class="image-title">AVOCADO TOAST</h4>
+                        <p class="section-description">A simple and delicious snack</p>
+                
+                        <h5> Ingredients:</h5>
+                        <ul class="recipe-ingredients">
+                            <li>Avocado</li>
+                            <li>Eggs </li>
+                            <li>Grain breads</li>
+                            <li>Salt</li>
+                            <li>Black pepper</li>
+                            <li>Lemon juice</li>
+                        </ul>
+
+                        <a class="recipe-link" href="https://www.k-recipes.com/avocado-egg-toast/" target="_blank">View Full Recipe</a>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imgs/cheackpea farinata.jpg" class="d-block w-100" alt="">
+                        <h4 class="image-title">CHEAKPEA FARINATA</h4>
+                        <p class="section-description">A crispy and delicious Mediterranean dish.</p>
+                
+                        <h5> Ingredients:</h5>
+                        <ul class="recipe-ingredients">
+                            <li>Chickpea flour</li>
+                            <li>Water</li>
+                            <li>Zucchini</li>
+                            <li>Olive oil</li>
+                            <li>Salt</li>
+                            <li>Pepper</li>
+                        </ul>
+
+                        <a class="recipe-link" href="https://www.nostrofiglio.it/famiglia/ricette/farinata-di-ceci-e-zucchine-il-segreto-per-far-mangiare-i-legumi-ai-bambini" target="_blank">View Full Recipe</a>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imgs/grilled salmon.jpg" class="d-block w-100" alt="">
+                        <h4 class="image-title">GRILLED SALMON</h4>
+                        <p class="section-description">A healthy and flavorful protein-rich meal.</p>
+                
+                        <h5> Ingredients:</h5>
+                        <ul class="recipe-ingredients">
+                            <li>Salmon fillets</li>
+                            <li>Mixed vegetables</li>
+                            <li>Lemon</li>
+                            <li>Olive oil</li>
+                            <li>Seasonings</li>
+                            <li>Fresh herbs</li>
+                        </ul>
+
+                        <a class="recipe-link" href="https://www.greenspringsbistro.com/grilled-salmon-with-veggies-recipe/#google_vignette" target="_blank">View Full Recipe</a>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#recipesCarousel" data-bs-slide="prev">
+                    <span class="arrow-symbol">&#10094;</span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#recipesCarousel" data-bs-slide="next">
+                    <span class="arrow-symbol">&#10095;</span>
+                    <span class="visually-hidden">Next </span>
+                </button>
     
-        </div>
+            </div>
     
-    </section>
+        </section>
+    </div>
+    
+    <div id="page-videos" style="display: none;">
 
-    <div class="section-divider" id="videos">
-        <p>04-VIDEOS</p>
+        <div class="section-divider" id="videos">
+            <p>04-VIDEOS</p>
+        </div>
+
+        <section class="videos">
+            <h3 class="section-title">Wellness starts with knowledge.</h3>
+            <p class="section-subtitle">Explore inspiring videos about nutrition and healthy living.</p>
+
+            <div class="video-columns">
+                <div class="video-item">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/W458a21H0zo?si=k-PPijuKZ0aK2_rH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+
+                <div class="video-item">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/rKgtm81yi94?si=KAc6C-epP9vDwCD-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+
+        </section>
     </div>
 
-    <section class="videos">
-        <h3 class="section-title">Wellness starts with knowledge.</h3>
-        <p class="section-subtitle">Explore inspiring videos about nutrition and healthy living.</p>
+    <div class="cookie-banner" id="cookie-banner">
+        <h3>BEFORE YOU START BROWSING</h3>
+        <p class="section-subtitle"> The site may use cookies and third-party content to improve your browsing experience. You can choose whether to enable optional cookies</p>
+       
+        <button type="button" class="cookie-reject" onclick="chooseCookies('reject')">
+            REJECT ALL COOKIES 
+        </button>
 
-        <div class="video-columns">
-            <div class="video-item">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/W458a21H0zo?si=k-PPijuKZ0aK2_rH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
+        <button type="button" class="cookie-optional" onclick="chooseCookies('optional')">
+            ACCEPT ONLY OPTIONAL COOKIES 
+        </button>
 
-            <div class="video-item">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/rKgtm81yi94?si=KAc6C-epP9vDwCD-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-        </div>
+        <button type="button" class="cookie-accept" onclick="chooseCookies('all')">
+            ACCEPT ALL COOKIES
+        </button>
+    </div>
 
-    </section>
+    <p id="cookie-message"></p>
 
+    <script>
+        function showSection(section) {
+            document.getElementById("home").style.display = "none";
+            document.getElementById("page-nutrition").style.display = "none";
+            document.getElementById("page-lifestyle").style.display = "none";
+            document.getElementById("page-recipes").style.display = "none";
+            document.getElementById("page-videos").style.display = "none";
+            document.getElementById(section).style.display = "block";
+            if (section == "home") {
+                document.getElementById("home").style.display = "";
+            }
 
-
-
-
+        }
+    </script>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   
+   <script>
+        function chooseCookies(choice) {
+            if (choice == "optional") {
+                document.getElementById("cookie-message").innerHTML =
+                    "You selected optional cookies.";
+            } else {
+                document.getElementById("cookie-message").innerHTML =
+                    "You selected all cookies.";
+            }
+
+            document.getElementById("cookie-banner").style.display = "none";
+        }
+    </script>
 
 </body>
 </html>
