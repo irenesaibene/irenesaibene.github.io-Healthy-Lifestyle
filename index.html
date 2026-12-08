@@ -25,15 +25,35 @@
             <a href="#" onclick="showSection('page-lifestyle')">LIFESTYLE</a>
             <a href="#" onclick="showSection('page-recipes')">RECIPES</a>
             <a href="#" onclick="showSection('page-videos')">VIDEOS</a>
+            <a href="#" onclick="showSection('page-contacts')">CONTACTS</a>
         </nav>
     </header>
 
-    <section class="hero" id="home">
-        <div class="hero-text">
-            <h2>EAT WELL. LIVE BETTER.</h2>
-            <p class="section-subtitle"> Discover simple habits for a healthier and more balanced lifestyle</p>
+    <div id="home">
+        <section class="hero">
+            <div class="hero-text">
+                <h2>EAT WELL. LIVE BETTER.</h2>
+                <p class="section-subtitle"> Discover simple habits for a healthier and more balanced lifestyle</p>
+            </div>
+        </section>
+
+        <div class="cookie-banner" id="cookie-banner">
+            <h3>BEFORE YOU START BROWSING</h3>
+            <p> The site may use cookies and third-party content to improve your browsing experience. You can choose whether to enable optional cookies</p>
+       
+            <button type="button" class="cookie-reject" onclick="chooseCookies('reject')">
+                REJECT ALL COOKIES 
+            </button>
+
+            <button type="button" class="cookie-optional" onclick="chooseCookies('optional')">
+                ACCEPT ONLY OPTIONAL COOKIES 
+            </button>
+
+            <button type="button" class="cookie-accept" onclick="chooseCookies('all')">
+                ACCEPT ALL COOKIES
+            </button>
         </div>
-    </section>
+    </div>
 
     <div id="page-nutrition" style="display: none;">
 
@@ -204,24 +224,37 @@
         </section>
     </div>
 
-    <div class="cookie-banner" id="cookie-banner">
-        <h3>BEFORE YOU START BROWSING</h3>
-        <p class="section-subtitle"> The site may use cookies and third-party content to improve your browsing experience. You can choose whether to enable optional cookies</p>
-       
-        <button type="button" class="cookie-reject" onclick="chooseCookies('reject')">
-            REJECT ALL COOKIES 
-        </button>
+    <div id="page-contacts" style="display:none">
 
-        <button type="button" class="cookie-optional" onclick="chooseCookies('optional')">
-            ACCEPT ONLY OPTIONAL COOKIES 
-        </button>
+        <div class="section-divider">
+            <p>05-GET IN TOUCH</p>
+        </div>
 
-        <button type="button" class="cookie-accept" onclick="chooseCookies('all')">
-            ACCEPT ALL COOKIES
-        </button>
+        <section class="contacts">
+            <h3 class="section-title"> Let's stay connected!</h3>
+            <p class="section-subtitle">Have a question or want to learn more? <br> Feel free to get in touch!</p>
+
+            <div class="contacts-columns">
+                <div class="contacts-item">
+                    <img src="contacts icon/envelope.svg" width="35" alt="Email">
+                    <h4 class="image-title">EMAIL</h4>
+                    <p class="section-description">irene.saibene@studenti.unimi.it</p>
+                </div>
+
+                <div class="contacts-item">
+                    <img src="contacts icon/telephone.svg" width="35" alt="Telephone">
+                    <h4 class="image-title">PHONE</h4>
+                    <p class="section-description">+39 345 530 1073</p>
+                </div>
+
+                <div class="contacts-item">
+                    <img src="contacts icon/linkedin.svg" width="35" alt="Telephone">
+                    <h4 class="image-title">LINKEDIN</h4>
+                    <p class="section-description"> <a href="https://www.linkedin.com/in/irene-saibene-05782830a?utm_source=share_via&utm_content=profile&utm_medium=member_ios">Irene Saibene</a></p>
+                </div>
+            </div>
+        </section>
     </div>
-
-    <p id="cookie-message"></p>
 
     <script>
         function showSection(section) {
@@ -230,6 +263,7 @@
             document.getElementById("page-lifestyle").style.display = "none";
             document.getElementById("page-recipes").style.display = "none";
             document.getElementById("page-videos").style.display = "none";
+            document.getElementById("page-contacts").style.display = "none";
             document.getElementById(section).style.display = "block";
             if (section == "home") {
                 document.getElementById("home").style.display = "";
@@ -242,14 +276,6 @@
    
    <script>
         function chooseCookies(choice) {
-            if (choice == "optional") {
-                document.getElementById("cookie-message").innerHTML =
-                    "You selected optional cookies.";
-            } else {
-                document.getElementById("cookie-message").innerHTML =
-                    "You selected all cookies.";
-            }
-
             document.getElementById("cookie-banner").style.display = "none";
         }
     </script>

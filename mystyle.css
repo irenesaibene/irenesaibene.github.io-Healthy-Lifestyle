@@ -89,6 +89,7 @@ nav a:hover{
     text-align: center;
     padding: 5px 20px 50px 20px;
     margin-bottom: 40px;
+    padding: 0px 20px 50px 20px;
 }
 
 .pyramid img {
@@ -131,6 +132,7 @@ nav a:hover{
 
 .lifestyle {
     margin-bottom: 40px;
+    padding: 0px 20px 50px 20px;
 }
 
 .lifestyle-columns {
@@ -167,6 +169,7 @@ nav a:hover{
     text-align: center;
     padding: 40px 30px 20px 30px;
     margin-bottom: 40px;
+    padding: 0px 20px 50px 20px;
 }
 
 #recipesCarousel {
@@ -240,7 +243,7 @@ nav a:hover{
     background-color: #F5F2E9;
     color: #354C3A;
     text-align: center;
-    padding: 40px 30px 60px 30px;
+    padding: 0px 20px 50px 20px;
 }
 
 .video-columns {
@@ -273,6 +276,52 @@ nav a:hover{
 .cookie-banner h3 {
     font-size: 20px;
     margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.cookie-banner p {
+    text-align: center;
+    font-style: italic;
+}
+
+.cookie-banner button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #354C3A;
+    border-radius: 8px;
+    background-color: #354C3A;
+    color: #F5F2E9;
+    font-size: 13px;
+}
+
+
+.contacts {
+    background-color: #F5F2E9;
+    color: #354C3A;
+    text-align: center;
+    padding: 0px 20px 50px 20px;
+}
+
+.contacts-columns {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.contacts-item {
+    width: 25%;
+    text-align: center;
+}
+
+.contacts-item img {
+    margin-bottom: 10px;
+}
+
+.contacts-item a {
+    color: #354C3A;
 }
 
 @media (max-width: 750px) {
