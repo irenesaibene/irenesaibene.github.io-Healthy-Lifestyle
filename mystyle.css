@@ -87,7 +87,6 @@ nav a:hover{
     background-color: #F5F2E9;
     color: #354c3a;
     text-align: center;
-    padding: 5px 20px 50px 20px;
     margin-bottom: 40px;
     padding: 0px 20px 50px 20px;
 }
@@ -324,6 +323,35 @@ nav a:hover{
     color: #354C3A;
 }
 
+footer {
+    background-color: #354C3A;
+    color: #F5F2E9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+}
+
+.footer-left {
+    border-left: 2px solid #F5F2E9;
+    padding-left: 20px;
+}
+
+.footer-left h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.footer-left p {
+    font-size: 16px;
+    font-style: italic;
+}
+
+.footer-right {
+    border-left: 2px solid #F5F2E9;
+    padding-left: 20px;
+}  
+
 @media (max-width: 750px) {
 
     header {
@@ -338,6 +366,7 @@ nav a:hover{
         display: flex;
         justify-content: center;
         gap: 10px;
+        flex-wrap: wrap;
     }
 
     nav a {
@@ -390,12 +419,16 @@ nav a:hover{
     }
 
     .pyramid {
-        padding: 5px 15px 20px 15px;
+        padding: 0px 20px 50px 20px;
     }
 
     .pyramid img {
         width: 100%;
         height: auto;
+    }
+
+    .lifestyle {
+        padding: 0px 20px 50px 20px;
     }
 
     .lifestyle-columns {
@@ -415,7 +448,7 @@ nav a:hover{
     }
 
     .recipes {
-        padding: 25px 15px 20px 15px;
+        padding: 0px 20px 50px 20px;
     }
 
     #recipesCarousel {
@@ -444,7 +477,7 @@ nav a:hover{
     }
 
     .videos {
-        padding: 25px 15px 40px 15px;
+        padding: 0px 20px 50px 20px;
     }
 
     .video-columns {
@@ -460,16 +493,37 @@ nav a:hover{
         width: 100%;
         height: 220px;
     }
-    
+
+    .contacts {
+        padding: 0px 20px 50px 20px;
+    }
+
     .contacts-columns {
-    flex-direction: column;
-    align-items: center;
-    gap: 35px;
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
     }
 
     .contacts-item {
-    width: 90%;
-    text-align: center;
+        width: 90%;
+        text-align: center;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 25px 15px;
+    }
+
+    .footer-left,
+    .footer-right {
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .footer-left h3 {
+        font-size: 20px;
     }
 }
 
