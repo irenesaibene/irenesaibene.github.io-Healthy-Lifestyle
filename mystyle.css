@@ -1,3 +1,5 @@
+/* GENERAL STYLE */
+
 * {
     box-sizing: border-box;
 }
@@ -8,6 +10,8 @@ body {
     color: #354c3a;
     font-family: Calibri, sans-serif;
 }
+
+/* HEADER AND NAVIGATION */
 
 header {
     text-align: center;
@@ -38,67 +42,7 @@ nav a:hover{
     color: #8a9b82;
 }
 
-.hero {
-    background-image: url("imgs/background.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-color: #F5F2E9;
-    height: 650px;
-    width: 85%;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 40px;
-    border-radius: 15px;
-}
-
-.hero-text {
-    width: 70%;
-    margin-left: auto;
-    margin-right: auto;
-    padding-top: 250px;
-    color: #4a5d42;
-    text-align: center;
-}
-
-.hero-text h2{
-    font-size: 50px;
-    margin-bottom: 20px;
-    font-weight: 600;
-}
-
-.section-divider {
-    background-color: #354c3a;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 0px;
-    margin-bottom: 40px;
-}
-
-.section-divider p {
-    font-size: 15px;
-    letter-spacing: 3px;
-    font-weight: bold;
-    margin: 0;
-}
-
-.pyramid {
-    background-color: #F5F2E9;
-    color: #354c3a;
-    text-align: center;
-    margin-bottom: 40px;
-    padding: 0px 20px 50px 20px;
-}
-
-.pyramid img {
-    width: 900px;
-    max-width: 100%;
-    height: auto;
-    margin-top: 30px;
-    margin-bottom: 30px;
-    border-radius: 30px;
-}
+/* TEXT STYLE */
 
 .section-title {
     font-size: 35px;
@@ -128,6 +72,113 @@ nav a:hover{
     margin-top: 15px;
     margin-bottom: 20px;
 }
+
+/* HOME PAGE */
+
+.hero {
+    background-image: url("imgs/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #F5F2E9;
+    height: 650px;
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+    border-radius: 15px;
+}
+
+.hero-text {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 250px;
+    color: #4a5d42;
+    text-align: center;
+}
+
+.hero-text h2{
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* COOKIE BANNER */
+
+.cookie-banner {
+    background-color: #F5F2E9;
+    color: #354C3A;
+    width: 85%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #354C3A;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.cookie-banner h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.cookie-banner p {
+    text-align: center;
+    font-style: italic;
+}
+
+.cookie-banner button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #354C3A;
+    border-radius: 8px;
+    background-color: #354C3A;
+    color: #F5F2E9;
+    font-size: 13px;
+}
+
+/* SECTION DIVIDERS */
+
+.section-divider {
+    background-color: #354c3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 0px;
+    margin-bottom: 40px;
+}
+
+.section-divider p {
+    font-size: 15px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* NUTRITION PAGE */
+
+.pyramid {
+    background-color: #F5F2E9;
+    color: #354c3a;
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 0px 20px 50px 20px;
+}
+
+.pyramid img {
+    width: 900px;
+    max-width: 100%;
+    height: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border-radius: 30px;
+}
+
+/* LIFESTYLE PAGE */
 
 .lifestyle {
     margin-bottom: 40px;
@@ -161,6 +212,15 @@ nav a:hover{
     margin-top: 20px;
     margin-bottom: 10px;
 }
+
+/* ZOOM EFFECT */
+
+.pyramid img:hover,
+.lifestyle-items img:hover {
+    transform: scale(1.05);
+}
+
+/* RECIPES PAGE */
 
 .recipes {
     background-color: #F5F2E9;
@@ -238,6 +298,8 @@ nav a:hover{
     color: #354C3A;
 }
 
+/* VIDEOS PAGE */
+
 .videos {
     background-color: #F5F2E9;
     color: #354C3A;
@@ -254,47 +316,14 @@ nav a:hover{
 
 .video-item {
     width: 45%;
+    padding: 20px;
 }
 
 .video-item iframe{
     border-radius: 15px;
 }
 
-.cookie-banner {
-    background-color: #F5F2E9;
-    color: #354C3A;
-    width: 85%;
-    max-width: 500px;
-    margin: 30px auto;
-    padding: 25px;
-    border: 1px solid #354C3A;
-    border-radius: 15px;
-    text-align: center;
-}
-
-.cookie-banner h3 {
-    font-size: 20px;
-    margin-bottom: 15px;
-    font-weight: bold;
-}
-
-.cookie-banner p {
-    text-align: center;
-    font-style: italic;
-}
-
-.cookie-banner button {
-    display: block;
-    width: 100%;
-    padding: 12px;
-    margin: 10px 0;
-    border: 1px solid #354C3A;
-    border-radius: 8px;
-    background-color: #354C3A;
-    color: #F5F2E9;
-    font-size: 13px;
-}
-
+/* CONTACTS PAGE */
 
 .contacts {
     background-color: #F5F2E9;
@@ -322,6 +351,8 @@ nav a:hover{
 .contacts-item a {
     color: #354C3A;
 }
+
+/* FOOTER */
 
 footer {
     background-color: #354C3A;
@@ -351,6 +382,8 @@ footer {
     border-left: 2px solid #F5F2E9;
     padding-left: 20px;
 }  
+
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 750px) {
 

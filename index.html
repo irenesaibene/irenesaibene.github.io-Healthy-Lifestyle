@@ -214,11 +214,21 @@
 
             <div class="video-columns">
                 <div class="video-item">
-                    <iframe width="560" height="315" src="https://www.youtube.com/embed/W458a21H0zo?si=k-PPijuKZ0aK2_rH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <iframe width="560" height="315" 
+                        src="https://www.youtube.com/embed/W458a21H0zo?autoplay=1&amp;mute=1" 
+                        title="YouTube video player"
+                        allow="autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
                 </div>
 
                 <div class="video-item">
-                    <iframe width="560" height="315" src="https://www.youtube.com/embed/rKgtm81yi94?si=KAc6C-epP9vDwCD-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <iframe width="560" height="315" 
+                        src="https://www.youtube.com/embed/rKgtm81yi94?autoplay=1&amp;mute=1" 
+                        title="YouTube video player"
+                        allow="autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </div>
 
@@ -269,44 +279,8 @@
         </div>
     </footer>
 
-    <script>
-        function showSection(section) {
-            document.getElementById("home").style.display = "none";
-            document.getElementById("page-nutrition").style.display = "none";
-            document.getElementById("page-lifestyle").style.display = "none";
-            document.getElementById("page-recipes").style.display = "none";
-            document.getElementById("page-videos").style.display = "none";
-            document.getElementById("page-contacts").style.display = "none";
-            document.getElementById(section).style.display = "block";
-            if (section == "home") {
-                document.getElementById("home").style.display = "";
-            }
-
-            document.getElementById("nav-home").style.textDecoration = "none";
-            document.getElementById("nav-page-nutrition").style.textDecoration = "none";
-            document.getElementById("nav-page-lifestyle").style.textDecoration = "none";
-            document.getElementById("nav-page-recipes").style.textDecoration = "none";
-            document.getElementById("nav-page-videos").style.textDecoration = "none";
-            document.getElementById("nav-page-contacts").style.textDecoration = "none";
-            document.getElementById("nav-" + section).style.textDecoration = "underline";
-
-            document.getElementById("nav-home").style.fontWeight = "normal";
-            document.getElementById("nav-page-nutrition").style.fontWeight = "normal";
-            document.getElementById("nav-page-lifestyle").style.fontWeight = "normal";
-            document.getElementById("nav-page-recipes").style.fontWeight = "normal";
-            document.getElementById("nav-page-videos").style.fontWeight = "normal";
-            document.getElementById("nav-page-contacts").style.fontWeight = "normal";
-            document.getElementById("nav-" + section).style.fontWeight = "bold";
-        }
-    </script>
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-   
-   <script>
-        function chooseCookies(choice) {
-            document.getElementById("cookie-banner").style.display = "none";
-        }
-    </script>
 
+    <script src="myscript.js"></script>
 </body>
 </html>
